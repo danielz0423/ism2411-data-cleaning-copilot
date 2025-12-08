@@ -1,11 +1,11 @@
-# Sunshine Outfitters – Data Cleaning Project 🌞👕  
+# Florida Outfitters – Data Cleaning Project 
 Python for Business – Data Preparation & Cleaning
 
 This project focuses on cleaning messy sales data for **Sunshine Outfitters**, a fictional Florida-based clothing company. The goal is to turn an inconsistent, error-filled raw CSV file into a clean dataset ready for business analysis.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 Sunshine Outfitters provided a messy CSV file containing:
 - Missing values  
 - Inconsistent column names  
@@ -21,7 +21,7 @@ The objective of this project was to fix these issues using Python and produce a
 
 ---
 
-## 🧼 Data Cleaning Steps
+## Data Cleaning Steps
 The Python script:
 1. Loaded the raw CSV  
 2. Standardized column names  
@@ -35,7 +35,7 @@ All cleaning occurs automatically through the Python script — the raw file is 
 
 ---
 
-## ▶️ Running the Script
+## Running the Script
 Inside Thonny:
 
 1. Open:  
@@ -46,7 +46,7 @@ Inside Thonny:
    
 ---
 
-## 🧪 Tools Used
+##  Tools Used
 - Python  
 - pandas  
 - Thonny IDE  
@@ -54,7 +54,7 @@ Inside Thonny:
 
 ---
 
-## 📊 Results
+## Results
 The final cleaned dataset is fully consistent and ready for:
 - Sales analysis  
 - Trend forecasting  
@@ -63,7 +63,7 @@ The final cleaned dataset is fully consistent and ready for:
 
 ---
 
-## ✍️ Author
+##  Author
 Daniel Zolotnisky  
 Python for Business – Data Cleaning Project  
 Fall 2025
